@@ -1,0 +1,686 @@
+$size_of_h3: 40px; 
+$line_height: 100%;
+$weight_of_h3: 700;
+$size_of_p:20px;
+$weight_of_p:500;
+$width_of_inputs:308px;
+$yellow_background_color_of_items:#F6B31F;
+$pink_background_color_of_items:#F3ACC8;
+$purpl_background_color_of_items:#8081BD;
+$dark_font_color:#334155;
+$white_font_color:#FFFFFF;
+
+@mixin h3_description (){
+         font-size: $size_of_h3;
+         line-height: $line_height;
+         font-weight: $weight_of_h3;
+        }
+
+@mixin p_description (){
+            font-size: $size_of_p;
+            font-weight: $weight_of_p;
+            line-height: $line_height;
+            margin-top: 27px;
+            }
+
+@mixin input_type_tel (){
+             border-radius: 50px;
+             border: none;
+             width: $width_of_inputs;
+             font-size: 10px;
+             line-height: 100%;
+             font-weight: 600;
+             padding: 14px 69px 14px 20px;
+             margin-right: 16px;
+             &:focus{
+                    outline: none;
+                }
+            }
+
+@mixin input_type_sumbit(){
+            font-size: 16px;
+            line-height: 100%;
+            font-weight: 700;
+            width: $width_of_inputs;
+            padding-block: 10px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+        }
+
+@mixin agreement(){
+         appearance: none;
+         width: 20px;
+         height: 20px;
+        
+         border-radius: 50%;
+         position: relative;
+         cursor: pointer;
+
+         &::after{ 
+           content:"✔";
+           font-size: 20px;
+           position: absolute;
+           top: 50%;
+           left: 50%;
+           transform: translate(-50%, -50%);
+           display: none;
+        }
+        }
+
+@mixin near_checkbox_p(){
+                display: inline-block;
+                font-size: 10px;
+                font-weight: 600;
+                line-height: 100%;
+                width: 171px;
+                margin-bottom: 50px;
+        }
+
+@mixin card() {
+            display: inline-block;
+            background-color: #FFF6D1;
+            margin-bottom: 29px;
+            margin-right: 20px;
+            border-radius: 10px;
+            height: 100px;
+            vertical-align: bottom;
+        }
+
+@mixin img() {
+            background-color:$white_font_color;
+            padding: 16px;
+            margin-top: 15px;
+            margin-left: 12px;
+            display: inline-block;
+            width: 70px;
+            height: 70px;
+        }
+                
+@mixin span() {
+                display: inline-block;
+                text-align: center;
+                font-size: 16px;
+                font-weight: 700;
+                line-height: 100%;
+                color: $dark_font_color;
+        }
+
+@mixin items_img(){
+             width: 76px;
+             height: 76px;
+             padding: 15px;
+             margin-right: 11px;
+             border-radius: 10px;
+            }
+
+
+@mixin items_label(){
+            display: inline-block;
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 100%;
+            color: $dark_font_color;
+            vertical-align: 30px;
+             }
+
+
+body,
+* {
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+     font-family: "Montserrat", sans-serif;
+    }
+
+
+.container{
+    max-width: 1420px;
+    margin: 0 auto;
+    }
+
+header{
+    
+nav{
+    
+    img{
+        margin-right: 243px;
+    margin-top: 32px;
+    display: inline-block;
+    margin-right: 200px;}
+    ul{
+        margin-right: 200px;
+        display: inline-block;
+        li:last-child{
+            margin-right: 0;
+        }
+        li{
+            display: inline-block;
+            margin-right: 20px;
+            a{
+                color: $dark_font_color;
+                font-size: 14px;
+                line-height: 100%;
+            }
+        }
+    }
+
+.btn_write{
+   
+    background-color: #8081BD;
+    padding: 11px 12px 14px 12px;
+    display: inline-block;
+    border-radius: 50px;
+    a{
+ color: $white_font_color;
+    }
+}}
+.description{
+    margin-top: 116px;
+
+     @for $i from 4 through 9 {  
+        .item-#{$i} {
+            margin-top:25px ;  
+        }
+        }
+
+ @for $i from 1 through 2 { 
+      .item-#{$i} {
+            margin-right:16px ;  
+        }
+        }
+    
+         @for $i from 4 through 5 { 
+      .item-#{$i} {
+            margin-right:16px ;  
+        }
+        }
+
+          @for $i from 7 through 8 { 
+      .item-#{$i} {
+            margin-right:16px ;  
+        }
+        }
+
+        @for $img from 1 through 9 {
+            @if ($img == 1){
+            .icon-#{$img} {
+                background-color: $yellow_background_color_of_items;
+            }
+        }
+          @else if ($img == 2){
+            .icon-#{$img}{
+                background-color:$pink_background_color_of_items;
+            }
+          }
+
+           @else if ($img == 3){
+            .icon-#{$img}{
+                background-color: $purpl_background_color_of_items;
+            }
+          }
+
+          
+           @else if ($img == 4){
+            .icon-#{$img}{
+                background-color: $purpl_background_color_of_items;
+            }
+          }
+
+          
+           @else if ($img == 5){
+            .icon-#{$img}{
+                background-color: $yellow_background_color_of_items;
+            }
+          }
+
+           @else if ($img == 6){
+            .icon-#{$img}{
+                background-color: $pink_background_color_of_items;
+            }
+          }
+
+          @else if ($img == 7){
+            .icon-#{$img}{
+                background-color: $pink_background_color_of_items;
+            }
+          }
+
+          @else if ($img == 8){
+            .icon-#{$img}{
+                background-color: $purpl_background_color_of_items;
+            }
+          }
+
+           @else if ($img == 9){
+            .icon-#{$img}{
+                background-color: $yellow_background_color_of_items
+            }
+          }
+
+    }
+    
+    
+    div{
+        display: inline-block;
+        width: 450px;
+        
+        img{
+            margin-right: 20px;
+            width: 76px;
+            height: 76px;
+            vertical-align: bottom;
+            padding: 15px;
+          
+        }
+        p{
+            display: inline-block;
+             width: 300px;
+            vertical-align: 25px;
+            color:$dark_font_color ;
+        }
+    }
+}
+}
+
+.feedback{
+    position: relative;
+    margin-top: 116px;
+    background-color: #8081BD;
+    padding-top: 50px;
+
+    .text{
+        width: 650px;
+        h3{
+          @include h3_description();
+          color: $white_font_color;
+        }
+        p{
+            @include p_description();
+            color: $white_font_color;
+        }
+        .number-button{
+            margin-top: 31px;
+            input[type="tel"]{
+                @include input_type_tel()
+                
+               
+            }
+             input[type="submit"]{
+              @include input_type_sumbit();    
+              color: $dark_font_color; 
+              background-color: #F6B31F;
+                }
+        }
+        #agreement1{
+         background-color: $white_font_color;
+         @include agreement();
+        
+        }
+        #agreement1:checked::after{
+            display: block;
+        }
+         
+        #agreement1 + p{
+               color:$white_font_color;
+               @include near_checkbox_p();
+            }
+        }
+    
+    
+    .img-stains{
+        position: absolute;
+        right: 5%;
+        top: -250px;
+    }
+    .img-kid{
+        position: absolute;
+        right: 20%;
+        top: -80px;
+    }
+}
+
+
+.product{
+    margin-top: 116px;
+    h3{
+      @include h3_description();
+      color:#8081BD ;  
+    }
+
+    .cards{
+        margin-top: 41px;
+        display: inline-block;
+    
+    .card-1{
+        @include card();
+        width: 268px;
+        img{
+            @include img();
+        }
+        span{
+            @include span();
+            
+            margin-left: 70px;
+            vertical-align: 30px;
+            }
+            }
+
+    .card-2{
+        @include card();
+        width: 557px;
+        img{
+            @include img();
+        }
+        span{
+            @include span();
+             width: 350px;
+            
+            margin-left: 60px;
+            vertical-align: 20px;
+            }
+            }
+
+    .card-3{
+        @include card();
+        width: 260px;
+        img{
+            @include img();    
+        }
+        span{
+            @include span();
+            width: 100px;
+            margin-left: 40px;
+            vertical-align: 20px;
+            }
+            }
+
+    .card-4{
+        @include card();
+        width: 260px;
+        margin-right: 0;
+        img{
+            @include img();
+            
+        }
+        span{
+            @include span();
+            width: 100px;
+            margin-left: 40px;
+            vertical-align: 20px;
+            }
+            }
+
+            
+    .card-5{
+        @include card();
+        width: 360px;
+        img{
+            @include img();
+        }
+        span{
+            @include span();
+            width: 150px;
+            margin-left: 70px;
+            vertical-align: 20px;
+            }
+            }
+
+    .card-6{
+        @include card();
+        width: 260px;
+        img{
+            @include img();
+            }
+        span{
+            @include span();
+            width: 150px;
+            margin-left: 20px;
+            vertical-align: 20px;
+            }
+            }
+
+    .card-7{
+        @include card();
+        width: 360px;
+        img{
+            @include img();
+            }
+        span{
+            @include span();
+            width: 220px;         
+            margin-left: 50px;
+            vertical-align: 20px;
+            }
+            }
+
+    .card-8{
+        @include card();
+        width: 360px;
+        margin-right: 0;
+        img{
+            @include img();    
+        }
+        span{
+            @include span();
+            margin-left: 20px;
+            vertical-align: 20px;
+            }
+            }
+
+    .card-9{
+        @include card();
+        width: 455px;
+        img{
+            @include img();
+            }
+        span{
+            @include span();
+            margin-left: 20px;
+            vertical-align: 30px;
+            }
+            }
+
+    .card-10{
+        @include card();
+        width: 455px;
+        img{
+            @include img();    
+        }
+        span{
+            @include span();
+            margin-left: 20px;
+            vertical-align: 30px;
+            }
+            }
+
+        .card-11{
+        @include card();
+        width: 455px;
+        margin-right: 0;
+        img{
+            @include img();    
+        }
+        span{
+            @include span();
+            width: 290px;
+            margin-left: 50px;
+            vertical-align: 25px;
+            }
+            }
+
+    }
+}
+
+    .advantages{
+        h3{
+            @include h3_description();
+            color: #8081BD;
+            margin-top: 116px;
+            margin-bottom: 24px;
+
+        }
+        p{
+            @include p_description();
+            color:$dark_font_color;
+            width: 700px;
+        }
+
+        .description{
+            margin-top: 72px;
+
+            .item-1{
+                display: inline-block;
+                width: 450px;
+                margin-right: 16px;
+                img{
+                   background-color: $yellow_background_color_of_items;
+                   @include items_img()
+                }
+                label {
+                @include items_label()
+                }
+            }
+
+            .item-2{
+                display: inline-block;
+                width: 450px;
+                margin-right: 16px;
+                img{
+                   background-color: $pink_background_color_of_items;
+                   @include items_img()
+                }
+                label {
+                @include items_label()
+                }
+            }
+
+             .item-3{
+                display: inline-block;
+                width: 450px;
+                img{
+                   background-color: $purpl_background_color_of_items;
+                   @include items_img()
+                }
+                label {
+                @include items_label()
+                }
+            }
+
+            .item-4{
+                display: inline-block;
+                width: 450px;
+                margin-top: 25px;
+                margin-right: 16px;
+                img{
+                   background-color: #0E95D3;
+                   @include items_img()
+                }
+                label {
+                @include items_label()
+                }
+            }
+
+             .item-5{
+                display: inline-block;
+                width: 450px;
+                margin-top: 25px;
+                margin-right: 16px;
+                img{
+                   background-color: $yellow_background_color_of_items;
+                   @include items_img()
+                }
+                label {
+                @include items_label()
+                }
+            }
+
+             .item-6{
+                display: inline-block;
+                width: 450px;
+                margin-top: 25px;
+                img{
+                   background-color: $pink_background_color_of_items;
+                   @include items_img()
+                }
+                label {
+                @include items_label()
+                }
+            }
+        }
+    }
+
+    footer{
+        background-color: #FFF6D1;
+        margin-top: 116px;
+        padding-top: 50px;
+        position: relative;
+       
+    
+         .text{
+        width: 650px;
+        h3{
+          @include h3_description();
+          color: $dark_font_color;
+        }
+        p{
+            @include p_description();
+            color: $dark_font_color;
+        }
+        .number-button{
+            margin-top: 31px;
+            input[type="tel"]{
+                @include input_type_tel();
+                background-color: #FDDC4E;
+                
+               
+            }
+             input[type="submit"]{
+              @include input_type_sumbit();    
+              color: $white_font_color; 
+              background-color: #EA5D4A;
+              
+                }
+        }
+        #agreement2{
+         background-color: $dark_font_color;
+         @include agreement();
+        
+        }
+        #agreement2:checked::after{
+            display: block;
+            color: $white_font_color;
+        }
+         
+          #agreement2 + p{
+               color: $dark_font_color;
+               @include near_checkbox_p();
+            }
+        }
+    
+    
+    .img-stains{
+        position: absolute;
+        right: 5%;
+        top: -250px;
+    }
+    .img-kid{
+        position: absolute;
+        right: 15%;
+        top: -50px;
+    }
+}
+    
+        
+
+    
+       
+            
+           
+
+        
+            
+        
+    
+
